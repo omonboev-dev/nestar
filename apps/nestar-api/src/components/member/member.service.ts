@@ -128,7 +128,10 @@ export class MemberService {
 				{
 					$facet: {
 						list: [{ $skip: (input.page - 1) * input.limit }, { $limit: input.limit }],
-						metaCounter: [{ $count: 'total' }],
+						metaCounter: [
+							{ $count: 'total' },
+							// meLiked
+						],
 					},
 				},
 			])
