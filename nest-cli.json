@@ -25,7 +25,8 @@
       "entryFile": "main",
       "sourceRoot": "apps/nestar-batch/src",
       "compilerOptions": {
-        "tsConfigPath": "apps/nestar-batch/tsconfig.app.json"
+        "tsConfigPath": "apps/nestar-batch/tsconfig.app.json",
+        "webpack": true
       }
     }
   }
